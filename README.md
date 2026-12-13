@@ -1,33 +1,33 @@
 <div align="center">
 
 # G. Kapelakos
-**Building digital experiences with intent and precision.**
+**Linux automation and mobile apps.**
 
 [![GitHub Status](https://img.shields.io/badge/Status-Building-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gkapelakos)
 [![Tech Stack](https://img.shields.io/badge/Stack-Systems_%7C_Flutter-000000?style=for-the-badge)](https://github.com/gkapelakos)
 
 ---
 
-### ✦ Philosophy
-I believe in **software minimalism**: the art of maximizing impact while minimizing complexity. 
-My work focuses on creating robust, performant systems—from automated Linux environments to intuitive mobile interfaces.
+### About
+I believe in **software minimalism**: getting the most impact from the least complexity. 
+I build automated Linux environments and mobile interfaces, and I want them to be robust and fast.
 
 ---
 
-### ⚡ Arsenal
+### Tech stack
 
-**Product Engineering**
+**Apps and web**
 <img src="https://skillicons.dev/icons?i=flutter,dart,js,java,html,css&theme=dark" />
 
-**Systems & Logic**
+**Languages and systems**
 <img src="https://skillicons.dev/icons?i=c,cpp,py,linux,bash&theme=dark" />
 
-**Environment & Tools**
+**Tools**
 <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
 
 ---
 
-### 🚀 Proof of Work
+### Projects
 
 <table align="center" border="0" cellpadding="0" cellspacing="0">
   <tr>
@@ -46,7 +46,7 @@ My work focuses on creating robust, performant systems—from automated Linux en
 
 ---
 
-### 📈 Kinetic Output
+### GitHub activity
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=gkapelakos&show_icons=true&theme=transparent&hide_border=true&title_color=ffffff&text_color=9f9f9f&icon_color=ffffff&count_private=true" width="48%" />
@@ -57,12 +57,6 @@ My work focuses on creating robust, performant systems—from automated Linux en
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=gkapelakos&theme=react-dark&bg_color=0d1117&hide_border=true&area=true&color=ffffff" width="95%" />
-</div>
-
----
-
-<div align="center">
-  <sub>"Simplicity is the ultimate sophistication." — Leonardo da Vinci</sub>
 </div>
 
 </div>
